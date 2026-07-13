@@ -1,0 +1,1 @@
+URL_DB = 'mysql+pymysql://root123456$@localhost:3306/library_db'
